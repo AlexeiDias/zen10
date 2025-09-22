@@ -51,7 +51,15 @@ export default function Home() {
       <section className="mt-10 bg-white text-black p-6 rounded-2xl shadow-xl max-w-xl w-full">
         <h2 className="text-2xl font-bold mb-4">✅ RSVP</h2>
         <p>Please RSVP by September 28 with your Roblox username and whether you’ll join virtually or in person.</p>
-        <p className="mt-2">Email: <a href="mailto:alexeidias@gmail.com" className="text-blue-600 underline">alexeidias@gmail.com</a></p>
+        <p className="mt-2">
+  RSVP texting:{" "}
+  <a
+    href="sms:+14157059104"
+    className="text-blue-600 underline font-semibold"
+  >
+    415-705-9104
+  </a>
+</p>
       </section>
       <section>
       <NotesForGrownUps />
