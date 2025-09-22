@@ -1,0 +1,17 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Zen Level 10 Birthday 🎉",
+  description: "Join Zen's 10th birthday Roblox party!",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body className="bg-gradient-to-b from-purple-600 to-indigo-800 text-white min-h-screen">
+        {children}
+      </body>
+    </html>
+  );
+}
